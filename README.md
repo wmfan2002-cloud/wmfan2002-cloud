@@ -1,84 +1,45 @@
-<div align="center">
+<p>
+  <a href="https://prismlab.wmxs.tech/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+      <img src="./assets/hero-light.svg" alt="WM (@wmfan2002-cloud) — Multi-Agent Workbenches, MCP Hubs &amp; Desktop Tools" width="100%">
+    </picture>
+  </a>
+</p>
 
-<!-- 贪吃蛇动画 -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wmfan2002-cloud/wmfan2002-cloud/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wmfan2002-cloud/wmfan2002-cloud/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/wmfan2002-cloud/wmfan2002-cloud/output/github-snake-dark.svg" width="100%" />
-</picture>
+<p>
+  <a href="https://prismlab.wmxs.tech/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-prismlab-dark.svg"><img src="./assets/btn-prismlab-light.svg" alt="prismlab.wmxs.tech" height="30"></picture></a>
+  <a href="https://github.com/wmfan2002-cloud?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-repos-dark.svg"><img src="./assets/btn-repos-light.svg" alt="(repos) public repositories" height="30"></picture></a>
+  <a href="mailto:wmfan2002@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-mail-dark.svg"><img src="./assets/btn-mail-light.svg" alt="(mail) wmfan2002@gmail.com" height="30"></picture></a>
+</p>
 
-<!-- 打字机动画 -->
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&random=false&width=620&height=50&lines=%3E+Context+Is+All+You+Need!!!;%3E+git+push+--force+%3D+true;%3E+while(true)+%7B+code();+%7D;%3E+502+Bad+Gateway+%7C+I'm+still+coding" alt="Typing" />
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-work-dark.svg">
+    <img src="./assets/sec-work-light.svg" alt="Selected Work · 精选项目" width="100%">
+  </picture>
+</p>
 
-</div>
+<p>
+  <a href="https://github.com/wmfan2002-cloud/PrismLab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-prismlab-dark.svg"><img src="./assets/card-prismlab-light.svg" alt="PrismLab — Multi-Agent Workbench" width="49%"></picture></a>&nbsp;<a href="https://github.com/wmfan2002-cloud/omni-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-omnimcp-dark.svg"><img src="./assets/card-omnimcp-light.svg" alt="omni-mcp — Cross-Platform MCP Hub" width="49%"></picture></a>
+</p>
 
----
+<p>
+  <a href="https://github.com/wmfan2002-cloud/naiwa-deleter"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-naiwa-dark.svg"><img src="./assets/card-naiwa-light.svg" alt="naiwa-deleter — Desktop Frog Companion" width="49%"></picture></a>&nbsp;<a href="https://github.com/wmfan2002-cloud/checkhub"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-checkhub-dark.svg"><img src="./assets/card-checkhub-light.svg" alt="checkhub — NewAPI Check-in Hub" width="49%"></picture></a>
+</p>
 
-<div align="center">
+<sub>More repos: <a href="https://github.com/wmfan2002-cloud/anyrouter-check">anyrouter-check</a> · <a href="https://github.com/wmfan2002-cloud/stylekit-desktop">stylekit-desktop</a> · <a href="https://github.com/wmfan2002-cloud/c2rust-verifier">c2rust-verifier</a> · <a href="https://github.com/wmfan2002-cloud/codar-magpie">codar-magpie</a> · <a href="https://github.com/wmfan2002-cloud/refactoring-skill">refactoring-skill</a></sub>
 
-<!-- 技术栈 -->
-<img src="https://skillicons.dev/icons?i=cpp,c,python,pytorch,go,rust,typescript,react,electron,vite,tailwind,r,docker,redis,mysql,linux,git,vscode&perline=9&theme=dark" alt="Tech Stack" />
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-activity-dark.svg">
+    <img src="./assets/sec-activity-light.svg" alt="Contribution Rhythm · 提交轨迹" width="100%">
+  </picture>
+</p>
 
-</div>
-
----
-
-<!-- 统计卡片 -->
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=wmfan2002-cloud&show_icons=true&theme=chartreuse-dark&hide_border=true&title_color=00FF41&icon_color=00FF41&text_color=FFFFFF&bg_color=0D1117" alt="GitHub Stats" height="170" />
-
-</td>
-<td align="center" width="33%">
-
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=wmfan2002-cloud&layout=compact&theme=chartreuse-dark&hide_border=true&title_color=00FF41&text_color=FFFFFF&bg_color=0D1117" alt="Top Languages" height="170" />
-
-</td>
-<td align="center" width="33%">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=wmfan2002-cloud&theme=chartreuse-dark&hide_border=true&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" height="170" />
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-<!-- 成就奖杯 -->
-<div align="center">
-
-<img src="https://github-profile-trophy-liard.vercel.app/?username=wmfan2002-cloud&theme=matrix&no-bg=true&no-frame=true&column=7" alt="Trophies" />
-
-</div>
-
----
-
-<!-- 活动图 -->
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=wmfan2002-cloud&theme=chartreuse-dark&hide_border=true&area=true&color=00FF41&line=00FF41&point=00FF41" alt="Activity Graph" width="100%" />
-
-</div>
-
----
-
-<!-- Metrics 面板 -->
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/wmfan2002-cloud/wmfan2002-cloud/main/github-metrics.svg" alt="Metrics" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/PRESS%20%5BR%5D-RETRY-00FF41?style=for-the-badge&labelColor=0D1117" alt="Retry" />
-
-</div>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wmfan2002-cloud/wmfan2002-cloud/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/wmfan2002-cloud/wmfan2002-cloud/output/github-snake.svg" alt="wmfan2002-cloud GitHub contribution snake" width="100%">
+  </picture>
+</p>
